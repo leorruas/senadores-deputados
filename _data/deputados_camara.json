@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-11-16T19:54:10Z",
+  "atualizado_em_utc": "2026-11-23T21:45:36Z",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados",
   "legislatura": 57,
   "total": 513,
@@ -130,6 +130,13 @@
       "partido": "CIDADANIA",
       "uf": "SP",
       "url": "https://www.camara.leg.br/deputados/178972"
+    },
+    {
+      "id": 204571,
+      "nome": "Alex Santana",
+      "partido": "REPUBLICANOS",
+      "uf": "BA",
+      "url": "https://www.camara.leg.br/deputados/204571"
     },
     {
       "id": 220542,
@@ -1693,13 +1700,6 @@
       "url": "https://www.camara.leg.br/deputados/204508"
     },
     {
-      "id": 74295,
-      "nome": "Inácio Arruda",
-      "partido": "PCdoB",
-      "uf": "CE",
-      "url": "https://www.camara.leg.br/deputados/74295"
-    },
-    {
       "id": 98615,
       "nome": "Ismael",
       "partido": "PL",
@@ -1845,6 +1845,13 @@
       "partido": "PT",
       "uf": "CE",
       "url": "https://www.camara.leg.br/deputados/141464"
+    },
+    {
+      "id": 141470,
+      "nome": "José Guimarães",
+      "partido": "PT",
+      "uf": "CE",
+      "url": "https://www.camara.leg.br/deputados/141470"
     },
     {
       "id": 204472,
@@ -2272,13 +2279,6 @@
       "partido": "PL",
       "uf": "RS",
       "url": "https://www.camara.leg.br/deputados/133810"
-    },
-    {
-      "id": 204558,
-      "nome": "Marcelo Nilo",
-      "partido": "REPUBLICANOS",
-      "uf": "BA",
-      "url": "https://www.camara.leg.br/deputados/204558"
     },
     {
       "id": 160161,
