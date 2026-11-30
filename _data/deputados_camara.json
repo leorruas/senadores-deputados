@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-11-23T21:45:36Z",
+  "atualizado_em_utc": "2026-11-30T22:58:00Z",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados",
   "legislatura": 57,
   "total": 513,
@@ -1497,13 +1497,6 @@
       "url": "https://www.camara.leg.br/deputados/204394"
     },
     {
-      "id": 74383,
-      "nome": "Giacobo",
-      "partido": "PSD",
-      "uf": "PR",
-      "url": "https://www.camara.leg.br/deputados/74383"
-    },
-    {
       "id": 204491,
       "nome": "Gilberto Abramo",
       "partido": "REPUBLICANOS",
@@ -1700,6 +1693,13 @@
       "url": "https://www.camara.leg.br/deputados/204508"
     },
     {
+      "id": 74295,
+      "nome": "Inácio Arruda",
+      "partido": "PCdoB",
+      "uf": "CE",
+      "url": "https://www.camara.leg.br/deputados/74295"
+    },
+    {
       "id": 98615,
       "nome": "Ismael",
       "partido": "PL",
@@ -1712,6 +1712,13 @@
       "partido": "MDB",
       "uf": "AL",
       "url": "https://www.camara.leg.br/deputados/204436"
+    },
+    {
+      "id": 225846,
+      "nome": "Itamar Paim",
+      "partido": "PL",
+      "uf": "PR",
+      "url": "https://www.camara.leg.br/deputados/225846"
     },
     {
       "id": 220696,
@@ -1845,13 +1852,6 @@
       "partido": "PT",
       "uf": "CE",
       "url": "https://www.camara.leg.br/deputados/141464"
-    },
-    {
-      "id": 141470,
-      "nome": "José Guimarães",
-      "partido": "PT",
-      "uf": "CE",
-      "url": "https://www.camara.leg.br/deputados/141470"
     },
     {
       "id": 204472,
@@ -2416,7 +2416,7 @@
     {
       "id": 204566,
       "nome": "Marreca Filho",
-      "partido": "PRD",
+      "partido": "PODE",
       "uf": "MA",
       "url": "https://www.camara.leg.br/deputados/204566"
     },
