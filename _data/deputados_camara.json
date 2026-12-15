@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-11-30T22:58:00Z",
+  "atualizado_em_utc": "2026-12-15T07:08:22Z",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados",
   "legislatura": 57,
   "total": 513,
@@ -130,13 +130,6 @@
       "partido": "CIDADANIA",
       "uf": "SP",
       "url": "https://www.camara.leg.br/deputados/178972"
-    },
-    {
-      "id": 204571,
-      "nome": "Alex Santana",
-      "partido": "REPUBLICANOS",
-      "uf": "BA",
-      "url": "https://www.camara.leg.br/deputados/204571"
     },
     {
       "id": 220542,
@@ -1252,13 +1245,6 @@
       "url": "https://www.camara.leg.br/deputados/204482"
     },
     {
-      "id": 74454,
-      "nome": "Eunício Oliveira",
-      "partido": "MDB",
-      "uf": "CE",
-      "url": "https://www.camara.leg.br/deputados/74454"
-    },
-    {
       "id": 178871,
       "nome": "Evair Vieira de Melo",
       "partido": "REPUBLICANOS",
@@ -2281,6 +2267,13 @@
       "url": "https://www.camara.leg.br/deputados/133810"
     },
     {
+      "id": 204558,
+      "nome": "Marcelo Nilo",
+      "partido": "REPUBLICANOS",
+      "uf": "BA",
+      "url": "https://www.camara.leg.br/deputados/204558"
+    },
+    {
       "id": 160161,
       "nome": "Marcelo Queiroz",
       "partido": "PSDB",
@@ -2552,6 +2545,13 @@
       "partido": "PL",
       "uf": "SP",
       "url": "https://www.camara.leg.br/deputados/160561"
+    },
+    {
+      "id": 238160,
+      "nome": "Moaceny Félix",
+      "partido": "MDB",
+      "uf": "CE",
+      "url": "https://www.camara.leg.br/deputados/238160"
     },
     {
       "id": 178997,
