@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-12-15T07:08:22Z",
+  "atualizado_em_utc": "2026-12-21T19:34:02Z",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados",
   "legislatura": 57,
   "total": 513,
@@ -1037,7 +1037,7 @@
     {
       "id": 220573,
       "nome": "Dorinaldo Malafaia",
-      "partido": "PDT",
+      "partido": "PT",
       "uf": "AP",
       "url": "https://www.camara.leg.br/deputados/220573"
     },
@@ -2353,7 +2353,7 @@
     {
       "id": 220604,
       "nome": "Marcos Tavares",
-      "partido": "PDT",
+      "partido": "PODE",
       "uf": "RJ",
       "url": "https://www.camara.leg.br/deputados/220604"
     },
@@ -2598,7 +2598,7 @@
     {
       "id": 220703,
       "nome": "Neto Carletto",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "url": "https://www.camara.leg.br/deputados/220703"
     },
