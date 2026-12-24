@@ -1,11 +1,8 @@
 name: Conferir situação eleitoral do Senado (2026)
 
+# Arquivo congelado: nenhuma execução automática. Manter despacho manual para recuperação.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/conferir_eleicao_senado_2026.py'
-      - '.github/workflows/conferir-eleicao-senado-2026.yml'
 
 permissions:
   contents: write

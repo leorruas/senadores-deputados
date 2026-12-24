@@ -1,11 +1,8 @@
 name: Importar votos nominais da PEC 221/2019
 
+# Arquivo congelado: nenhuma execução automática. Manter despacho manual para recuperação.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/importar_votos_pec_221_2019.py'
-      - '.github/workflows/importar-votos-pec-221-2019.yml'
 
 permissions:
   contents: write
