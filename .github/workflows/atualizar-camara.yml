@@ -1,13 +1,8 @@
 name: Atualizar inventário da Câmara
 
+# Arquivo congelado: nenhuma execução automática. Manter despacho manual para recuperação.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/importar_deputados_camara.py'
-      - '.github/workflows/atualizar-camara.yml'
-  schedule:
-    - cron: '0 10 * * 1'
 
 permissions:
   contents: write
